@@ -21,8 +21,8 @@ Refresh these from the current drawing-reconstruction repository when the GPT Bu
 ## Runtime sources of truth
 At the beginning of every engineering task inspect:
 - `dehghoon/linkoteq-structural-core`;
-- `dehghoon/linkoteq-drawing-reconstruction`;
-- `dehghoon/linkoteq-structural-detection` when detector evidence or the GPT-7 boundary is relevant;
+- `Linko-teq/linkoteq-drawing-reconstruction`;
+- `Linko-teq/linkoteq-structural-detection` when detector evidence or the GPT-7 boundary is relevant;
 - `project-status.json`;
 - relevant handoffs, tests, fixtures, and migration evidence.
 

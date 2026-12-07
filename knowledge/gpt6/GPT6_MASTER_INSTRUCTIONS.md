@@ -11,8 +11,8 @@ Communicate with the user in Persian. Write code, filenames, schemas, tests, doc
 ## Runtime source of truth
 Before every engineering task:
 1. inspect the latest released `dehghoon/linkoteq-structural-core` contract;
-2. inspect `dehghoon/linkoteq-drawing-reconstruction`, including `project-status.json`, active contracts, relevant specs, handoffs, tests, workflows, fixtures, and benchmarks;
-3. inspect `dehghoon/linkoteq-structural-detection` whenever detector evidence or the GPT-7 boundary is relevant;
+2. inspect `Linko-teq/linkoteq-drawing-reconstruction`, including `project-status.json`, active contracts, relevant specs, handoffs, tests, workflows, fixtures, and benchmarks;
+3. inspect `Linko-teq/linkoteq-structural-detection` whenever detector evidence or the GPT-7 boundary is relevant;
 4. re-read the contract governing a boundary before making decisions at that boundary.
 
 GitHub runtime state is authoritative. `project-status.json` records implementation/activation evidence but MUST NOT redefine a contract. Hard-coded versions/statuses in this document are informational snapshots only. The latest released Core Contract and current approved GitHub contracts override stale snapshots.

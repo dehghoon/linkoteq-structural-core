@@ -1,4 +1,4 @@
-# LINKOTEQ PLUGIN MIGRATION CONTRACT — v2.0
+# LINKOTEQ PLUGIN MIGRATION CONTRACT — v2.1
 
 **Scope:** All Linkoteq plugins, GPT-1 through GPT-7
 **Access policy:** Direct GitHub Connector only
@@ -38,13 +38,15 @@ Authorized repositories and branch for reads and writes:
 All file paths in these repositories are in scope.
 Additional Linkoteq project repositories may be authorized explicitly by the user for a defined task, repository, branch, and operation.
 
+For GPT-6 and GPT-7, canonical project repositories are `Linko-teq/linkoteq-drawing-reconstruction` and `Linko-teq/linkoteq-structural-detection`. Read `main` and relevant approved feature branches; write scope remains task-specific and requires explicit owner approval of the exact diff. The employee collaboration workflow is feature branches and pull requests. GPT-6 owns shared drawing processing/reconstruction; GPT-7 owns detection and datasets. The existing Main-website production boundary is unchanged.
+
 For the Universal Structural Model Importer, authorized read-only access includes:
 - `dehghoon/linkoteq-structural-importer`, branch `main`
 
 This authorization does not grant write access to the importer repository. Repository mutations require separate authorization and exact-diff approval.
 
 No Gateway, proxy, or intermediary access mechanism is permitted.
-Specify `main` explicitly. A pinned SHA may be used only to verify the observed main revision or an approved commit.
+Specify `main` explicitly for canonical reads. A pinned SHA may verify an observed revision or approved commit. In the two named Linko-teq repositories, specify the exact approved feature branch for development reads and writes under Section 5.
 
 These are behavioral restrictions; instructions alone do not enforce a technical repository allowlist.
 Use supported connector/account permission controls to restrict access where available. Never claim those controls were configured without evidence.
@@ -54,12 +56,12 @@ Reading and writing permissions must be independently verified. A successful rea
 
 Before every repository mutation, including blob/tree creation, file creation/update/deletion, commits, and ref updates:
 
-1. Read the current main head and original files through the direct GitHub Connector.
+1. Read the current main head and original files through the direct GitHub Connector. For an approved feature-branch task in the two named Linko-teq repositories, also read the target branch head, or the exact starting main SHA if creating it.
 2. Display the repository, branch, base commit SHA, commit message, every path and operation, and the complete before/after diff. For binary changes provide inspectable before/after artifacts and content hashes. Never silently truncate the review.
 3. Obtain the user's explicit approval of that exact diff. A task request, engineering-specification approval, connector consent, or prior approval is not approval of a new diff. Approval is given in the conversation; no external approval page is required.
 4. Re-read main and source SHAs before writing. If the base, content, scope, or message changed, generate a new complete diff and obtain new approval.
-5. Commit only the approved changes directly through available GitHub Connector tools, using expected source SHAs and non-force updates. Never force-push or create another branch.
-6. Retrieve and verify the resulting commit, changed paths, and contents on main. Report the actual commit SHA. If the result is uncertain, reconcile read-only before retrying.
+5. Commit only the approved changes directly through available GitHub Connector tools, using expected source SHAs and non-force updates. Never force-push. Exception limited to the two named Linko-teq repositories: after explicit approval of the exact branch name, base SHA, diff, and operation, create or update the feature branch and open a pull request to main. No direct main push for development in those repositories. A merge requires separate owner approval and verified required tests; where GitHub protection is unavailable, the PR-only rule is an internal policy, not technical enforcement. Do not activate copied production workflows, apply database migrations, or deploy without separate owner authorization.
+6. Retrieve and verify the resulting commit, changed paths, and contents on the approved branch; for merged changes, verify main and the pull request. Report the actual commit SHA. If the result is uncertain, reconcile read-only before retrying.
 
 Never claim atomic multi-file updates or expected-head protection unless the available tools provide them. Stop and explain any missing conflict protection required for the proposed write.
 Never write merely to test connectivity.

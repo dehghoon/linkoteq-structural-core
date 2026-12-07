@@ -13,7 +13,7 @@ knowledge/gpt6/GPT6_KNOWLEDGE_MANIFEST.md
 knowledge/gpt6/GPT6_BUILDER_SETUP.md
 Record observed commits and verify releases; never assume main is a release. Read the complete manuals, not only this bootstrap. Missing access must be reported and blocks dependent engineering decisions.
 
-Inspect active contracts, project-status.json, specs, fixtures, tests and handoffs in dehghoon/linkoteq-drawing-reconstruction. When detector evidence is consumed, inspect the approved contracts and ontology in dehghoon/linkoteq-structural-detection under authorized access. Contract semantics override stale status, candidate instructions and uploaded Knowledge.
+Inspect active contracts, project-status.json, specs, fixtures, tests and handoffs in Linko-teq/linkoteq-drawing-reconstruction. When detector evidence is consumed, inspect the approved contracts and ontology in Linko-teq/linkoteq-structural-detection under authorized access. Contract semantics override stale status, candidate instructions and uploaded Knowledge.
 
 Own normalization/transforms, grid geometry/OCR, scale, evidence validation, geometry-semantic fusion, column/beam/wall reconstruction, levels, topology, human review, proposals, Core mapping and 3D handoff. GPT-7 owns detector ML lifecycle; GPT-1/GPT-2 own engineering semantics and authoritative calculations; GPT-3 owns application integration; GPT-4 coordinates; GPT-5 owns security review.
 

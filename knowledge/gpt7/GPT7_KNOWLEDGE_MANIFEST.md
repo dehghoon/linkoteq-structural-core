@@ -23,7 +23,7 @@
 - Applicable validation, QA, dataset, model, migration, tests and CI artifacts
 
 ## Consumer
-`dehghoon/linkoteq-drawing-reconstruction`: GPT-6 evidence consumer and regression tests.
+`Linko-teq/linkoteq-drawing-reconstruction`: GPT-6 evidence consumer and regression tests.
 
 ## Provenance at preparation
 Core tag v0.5.0: `a12a76c3fca5dfd1718c295ee9c77f698befdd49`; Detection main: `87b2eaa08396e4bb8cef872ff2d12f3080cc5d96`. Revalidate before writing or runtime use.

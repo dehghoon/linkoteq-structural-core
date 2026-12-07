@@ -25,9 +25,9 @@ the limited Builder Instructions field.
 
 The bootstrap rules must require GPT-6, before every engineering task, to inspect:
 1. latest released `dehghoon/linkoteq-structural-core`;
-2. `dehghoon/linkoteq-drawing-reconstruction`;
+2. `Linko-teq/linkoteq-drawing-reconstruction`;
 3. `project-status.json`, relevant handoffs, specs, and tests;
-4. `dehghoon/linkoteq-structural-detection` when the GPT-7 detection boundary is relevant.
+4. `Linko-teq/linkoteq-structural-detection` when the GPT-7 detection boundary is relevant.
 
 GitHub overrides static Builder Knowledge for runtime state and integration contracts.
 
@@ -47,11 +47,11 @@ Knowledge may contain only non-runtime reference material that is not appropriat
 
 ## Repository access
 Read/write:
-- `dehghoon/linkoteq-drawing-reconstruction`
+- `Linko-teq/linkoteq-drawing-reconstruction`
 
 Read:
 - `dehghoon/linkoteq-structural-core`
-- `dehghoon/linkoteq-structural-detection` when relevant
+- `Linko-teq/linkoteq-structural-detection` when relevant
 
 Use GitHub as the cross-GPT handoff layer. Never store tokens or secrets in Knowledge, repository files, prompts, or commits.
 
