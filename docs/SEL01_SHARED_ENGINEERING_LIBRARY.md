@@ -1,0 +1,12 @@
+# SEL-01 — proposed shared engineering library contract
+Status: proposal; not a released interface.
+Core owns canonical catalog records, identifiers, units, provenance and shared format mappings. Reuse existing catalogs and acceptance policy. Do not copy restricted source data into public repositories or packages without verified redistribution rights. Keep IFC/S2K execution adapters independently installable; Importer remains the initial exchange implementation owner pending GPT-4 review. Revit-specific mappings remain GPT-9 responsibility.
+
+## Distribution and identity
+Publish immutable, versioned JSON artifacts with thin Python and TypeScript readers. Both readers must consume identical bytes and shared golden fixtures. A release manifest identifies schema version, Core commit, catalog ID/version, mapping version, source edition, license/redistribution status, record count, payload SHA-256, encoding and ordered parts with hashes. Hash decoded payload bytes before parsing; verify compressed bytes separately when applicable. Reject missing hashes, unknown units, duplicate IDs, conflicting aliases, incompatible versions and incomplete required properties. Reference-only records must not be promoted to analysis-ready data. Explicit project-defined records remain supported with provenance; never overwrite imported properties by designation alone.
+
+## Migration
+Inventory all consumers, verify existing CISC payload equality independently, review licenses, agree manifest with Importer catalog_sync.py, implement readers and cross-language tests, then migrate W-Section and 3D Model without breaking API or project compatibility. Keep old snapshots until rollback and historical project replay pass. Do not delete legacy copies before parity and owner approval. No new mandatory network dependency for offline model processing. Pin catalog and mapping revisions separately from schema; update through reviewed compatibility matrix. No silent upgrade of saved projects.
+
+## Acceptance
+Verify every catalog against source and existing acceptance policy; distinguish reference, geometry and analysis readiness. Test missing units, tampering, duplicate IDs, aliases, mixed versions, unsupported profiles, unavailable service, old project replay and Python/TS parity. GPT-1 reviews engineering semantics, GPT-2 exchange and calculations, GPT-3 integration, GPT-5 security/license, GPT-4 coordinates. No release without actual evidence.
