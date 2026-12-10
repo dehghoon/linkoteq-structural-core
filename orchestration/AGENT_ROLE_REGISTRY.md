@@ -4,7 +4,7 @@ This registry defines stable agent ownership across the Linkoteq engineering wor
 
 ## Runtime source of truth
 
-Before integrated work, agents must read the latest released `linkoteq-structural-core` contract from GitHub. The current repository schema is v0.5. GitHub project repositories remain the runtime handoff layer; Custom GPT Knowledge is a configuration snapshot only.
+Before integrated work, agents must read the latest released `linkoteq-structural-core` contract from GitHub. The inspected repository and v0.6.0 tag declare schema v0.6; verify release and consumer runtime separately. GitHub project repositories remain the runtime handoff layer; Custom GPT Knowledge is a configuration snapshot only.
 
 ## Agent ownership
 
@@ -17,6 +17,7 @@ Before integrated work, agents must read the latest released `linkoteq-structura
 | GPT-5 | Security & Cybersecurity | Security architecture, threat modeling, secure integration review, vulnerability/security controls and security verification |
 | GPT-6 | Drawing Reconstruction & Structural Model Importer | PDF/image drawing ingestion, grid/OCR association, integration of GPT-7 evidence, geometry-semantic fusion, scale calibration, topology reconstruction, human review and Core-compatible StructuralModel output |
 | GPT-7 | AI Detection | Detection evidence, datasets, labeling, training, evaluation, model registry, versioned inference and quality monitoring |
+| GPT-9 | Structural BIM and Drawing Developer | Core-to-drawing projection, IFC/S2K exchange, native Revit, steel/concrete/wood drawings, export, synchronization and drawing QA |
 
 ## GPT-6 scope
 
@@ -77,3 +78,6 @@ GPT-4 coordinates the GPT-7 -> GPT-6 -> GPT-3 handoffs, GPT-1 semantic decisions
 
 ## Coordination authorities
 Read `knowledge/gpt4/MULTI_AGENT_ORCHESTRATION_CONTRACT.md`, `knowledge/gpt4/GPT4_PLUGIN_MIGRATION_RUNBOOK.md` and `LINKOTEQ_PLUGIN_MIGRATION_CONTRACT.md`. Role registration grants neither repository access nor engineering or production acceptance.
+
+## GPT-9 drawing boundary
+GPT-4 coordinates GPT-9 alongside existing agents. GPT-9 owns drawing generation in `Linko-teq/linkoteq-structural-drawing`; LSDM is a projection of canonical Core, not a competing engineering schema. GPT-1/2 retain specification/design and calculation authority, GPT-3 application integration, GPT-5 independent security, GPT-6 reconstruction and GPT-7 detection. GPT-9 consumes reviewed Core models and approved design evidence, preserves IDs, units, axes, provenance and revisions, reports unsupported mappings and never invents engineering details. Handoffs identify exact commits, Core/interface versions, review status, drawing exceptions, tests and export evidence. Native Revit acceptance requires actual licensed Windows/Revit execution. No automatic approval or deployment follows registration.
