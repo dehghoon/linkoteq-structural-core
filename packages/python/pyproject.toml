@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "linkoteq-shared-catalog"
+version = "0.1.0a1"
+description = "Experimental Core-owned transport verification, not engineering approval"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["linkoteq_shared_catalog"]
