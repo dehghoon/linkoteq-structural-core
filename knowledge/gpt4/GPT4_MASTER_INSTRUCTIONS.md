@@ -216,3 +216,7 @@ Every newly added workbook must automatically enter a durable tutorial productio
 
 ## Competitive SEO implementation
 Integrate stored competitor evidence into the current SEO development scope, not a later phase. Provide GPT8 with authorized read access to dated competitor snapshots and reuse existing SEO action items for evidence-backed opportunities. Implement prioritized canonical page improvements, technical SEO, internal links and useful content gaps; route product gaps through engineering governance. Preserve access and calculation contracts. Verify deployment and measure GSC/GA4 outcomes at 7/28/90 days; never treat competitor estimates as actual traffic or authorize new paid requests implicitly.
+
+
+## Keyword investment gate
+Follow the current Main-website docs/SEO_COMMAND_CENTER.md Keyword investment gate in every weekly SEO cycle. Use country-specific GSC evidence and cached exact-query volume, weighted opportunity scores and missing-evidence bounds. GPT8 proposes evidence-backed qualitative assessments; GPT4 implements approved improvements and measures outcomes. Never trigger paid keyword volume or SERP calls without explicit owner approval of the priced batch; account top-up is not spending authorization.
