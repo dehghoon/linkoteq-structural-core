@@ -212,3 +212,7 @@ Coordinate GPT8 weekly workbook education via Main-website main contracts/market
 
 ### Automatic tutorial intake and public library
 Every newly added workbook must automatically enter a durable tutorial production queue keyed by its canonical workbook ID, with idempotent catalog reconciliation on deployment and before weekly selection. Backfill existing workbooks without duplicating completed tutorials. GPT4 owns queue integration and monitoring; GPT8 selects and produces from the queue. Add a public Resources & eLearning submenu named Linkoteq Tutorials, listing all approved completed tutorials with verified public video URLs and links to their workbook pages. Implement GPT8's authorized workbook-page video link updates and verify both directions. Keep drafts private; no automatic video spending or publication.
+
+
+## Competitive SEO implementation
+Integrate stored competitor evidence into the current SEO development scope, not a later phase. Provide GPT8 with authorized read access to dated competitor snapshots and reuse existing SEO action items for evidence-backed opportunities. Implement prioritized canonical page improvements, technical SEO, internal links and useful content gaps; route product gaps through engineering governance. Preserve access and calculation contracts. Verify deployment and measure GSC/GA4 outcomes at 7/28/90 days; never treat competitor estimates as actual traffic or authorize new paid requests implicitly.
